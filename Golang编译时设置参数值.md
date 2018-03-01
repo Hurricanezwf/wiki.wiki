@@ -1,5 +1,5 @@
 ### 方法
-`go build -ldflags="-X pkg.variable1=value  -X pkg.variable2=value"` \
+`go build -ldflags="-X pkg.variable1=value  -X pkg.variable2=value"`
 
 pkg表示包名
 
