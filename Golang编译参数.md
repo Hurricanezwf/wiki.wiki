@@ -12,3 +12,7 @@ func GetConfigString() string {
 	return "it is debug....."
 }
 ```
+
+* 逃逸分析 go build -gcflags="-l -m"
+
+* 编译带符号信息的debug版本go build -gcflags="-l -N"，可用dlv进行调试
