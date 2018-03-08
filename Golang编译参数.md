@@ -16,3 +16,10 @@ func GetConfigString() string {
 * 逃逸分析 go build -gcflags="-l -m"
 
 * 编译带符号信息的debug版本go build -gcflags="-l -N"，可用dlv进行调试
+
+* Go交叉编译
+```Go
+// GOOS可选darwin、freebsd、linux、windows
+// GOARCH可选386、amd64、arm
+编译方法：GOOS=linux GOARCH=amd64 go build main.go
+```
