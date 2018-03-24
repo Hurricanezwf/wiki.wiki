@@ -23,3 +23,9 @@ func GetConfigString() string {
 // GOARCH可选386、amd64、arm
 编译方法：GOOS=linux GOARCH=amd64 go build main.go
 ```
+
+* 竞态检测（检查程序中是否存在并发读写但未加锁的变量）
+```Go
+go build -race
+然后运行程序，观察stderr是否有data race提示的文本段出现，并按照给出的堆栈地址修复
+```
