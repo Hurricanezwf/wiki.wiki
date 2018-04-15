@@ -15,7 +15,7 @@ issue: 如何免root操作docker?
 ```
 
 ### 2. 准备好所有需要的镜像
-* 由于众所周知的缘故，这里需要提前下载好过程中需要的所有镜像并导入到<**所有结点**>的docker中。 \
+* 由于众所周知的缘故，这里需要提前下载好过程中需要的所有镜像并导入到<**所有结点**>的docker中。
 * overlay网络部分我这里选择了flannel
 ```Go
 REPOSITORY                                               TAG                 IMAGE ID            CREATED             SIZE
@@ -38,6 +38,12 @@ issue: 为什么你知道需要准备这些镜像？
 > 对于安装overlay网络需要的镜像，可以下载对应的yaml文件，在其中找image字段对应的配置
 ```
 
+```Go
+issue: 镜像从那里获取？
+> 方式1: 从https://dev.aliyun.com/search.html?spm=5176.100208.8.1.NpI1pH搜索pull下来并重新打tag
+> 方式2: 从我打包好的地址获取(待补充)
+```
+
 
 ### 3. 添加kubernetev1.9.3的yum源
 这里默认采用64bit系统, 如果需要其他架构或者是其他版本的，可以从这里找https://cbs.centos.org/repos/
@@ -52,5 +58,19 @@ repo_gpgcheck=0
 EOF
 yum makecache
 ```
+
+
+### 4. 操作系统设置
+**必须保证在每次kubeadm init之前，下面设置始终满足** \
+主要包含：
+* 关闭防火墙
+* 关闭selinux
+* 关闭swap内存功能
+```Go
+systemctl stop firewalld
+setenforce 0
+swapoff -a
+```
+
 
 
