@@ -70,4 +70,4 @@ func main() {
 
 ### 3.标准库中的json的性能差，会导致大量的堆分配和gc，建议使用第三方替代。
 可选替代：
-> https://github.com/blakef/jsonifier
+> https://github.com/json-iterator/go
