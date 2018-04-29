@@ -7,4 +7,5 @@
 > 参照: https://github.com/emacs-evil/evil
 
 ### 安装Go开发环境
+> 先安装company-go
 > 参照: http://blog.yuantops.com/tech/emacs-config-go-dev-environ/
