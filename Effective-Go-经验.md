@@ -63,3 +63,11 @@ func main() {
 // time ./main
 // ./main  0.00s user 0.00s system 89% cpu 0.002 total
 ```
+
+
+### 2.建议用Pool来缓存频繁使用的类似于[]byte或者bytes.Buffer等。
+避免频繁创建和销毁，这块可以重复利用。用带buffer的channel即可模拟实现一个pool。
+
+### 3.标准库中的json的性能差，会导致大量的堆分配和gc，建议使用第三方替代。
+可选替代：
+> https://github.com/blakef/jsonifier
