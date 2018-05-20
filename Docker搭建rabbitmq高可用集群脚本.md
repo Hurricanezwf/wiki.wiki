@@ -69,3 +69,5 @@ docker exec -it rabbitmq1 bash -c "rabbitmqctl cluster_status"
 docker exec -it rabbitmq1 rabbitmqctl \
     set_policy ha-all 'queue.+' '{"ha-mode":"all"}'
 ```
+
+参考链接： https://meiqiyuan.com/blog/build-rabbitmq-mirror-queue-in-docker/
