@@ -76,7 +76,7 @@ docker exec -it rabbitmq1 rabbitmqctl \
 ```
 
 ### 第二步：配置HAProxy反向代理
-此处用haproxy反代访问集群以及management。
+此处用haproxy反代访问集群以及management。  
 注意：这里的haproxy与rabbitmq集群在同一个网络中，即docker --network=rabbitmq-net
 
 HAProxy配置如下：
