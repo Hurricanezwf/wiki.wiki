@@ -1,5 +1,6 @@
 Welcome to my wiki!
 
-Search what you want in the right side pages. If you could not search in pages by keyword, the [plugin](https://github.com/linyows/github-wiki-search) may be a good choice.
-
-Contact: zhouwenfeng@mmtrix.com
+后续这些文档会陆续迁移至自建的confluence中  
+地  址：cf.zhouwenfeng.top  
+用户名：guest  
+密  码：guest  
